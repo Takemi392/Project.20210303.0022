@@ -4,8 +4,8 @@ Desktop.iniから不要な項目を消したくて作った。
 
 ## Development
 + Windows 11 Pro
-+ Visual Studio 2022
-+ .Net 8.0
++ Visual Studio 2026
++ .Net 11.0
 
 ## Install / Uninstall
 No Installer
@@ -20,4 +20,4 @@ Configuration.json
 [Takemi392](https://github.com/Takemi392)
 
 ## LastUpdated
-2024/01/23 02:17
+2026/12/20 13:32
